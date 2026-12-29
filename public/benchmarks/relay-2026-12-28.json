@@ -1,0 +1,1526 @@
+{
+  "version": "v0.2.6",
+  "commit": "a6499d23416894dbcc9b17e36141970c3057965b",
+  "time_zone": "Asia/Shanghai",
+  "start": "2026-12-28T12:34:12.683+08:00",
+  "end": "2026-12-28T12:36:16.837+08:00",
+  "client": "China Mobile / macOS / Wi-Fi",
+  "server": "China Telecom / fnOS NAS / Ethernet / Docker bridge",
+  "relay": "China Unicom / Windows / Wi-Fi / UDP only",
+  "limits": {
+    "rounds": 5,
+    "bytes": 20000000,
+    "duration_ms": 5000,
+    "ping_timeout_ms": 2000
+  },
+  "fields": {
+    "up": "Mobile to Telecom",
+    "down": "Telecom to Mobile",
+    "wall_mbps": "received bytes * 0.008 / wall_ms (full measure call)",
+    "mbps": "i3t-flow Measured::bits_per_second / 1e6",
+    "missing_direction": "not attempted because reachability checks failed or the direction was not scheduled",
+    "path_checks": "client snapshots: warm-up, before transfer, after each attempted direction",
+    "forwarding": "relay counters for forwarded datagrams including relay headers. Times recorded on client on receipt of each log entry."
+  },
+  "summary": {
+    "direct": {
+      "ping_attempts": 40,
+      "ping_successes": 20,
+      "rtt_median_ms": 16.913958,
+      "rtt_p95_ms": 77.873625,
+      "up": {
+        "attempted": 1,
+        "received_summary": 1,
+        "full_20MB": 0,
+        "median_wall_mbps": 0.089043,
+        "median_steady_mbps": null,
+        "steady_verified": 0
+      },
+      "down": {
+        "attempted": 0,
+        "received_summary": 0,
+        "full_20MB": 0,
+        "median_wall_mbps": null,
+        "median_steady_mbps": null,
+        "steady_verified": 0
+      }
+    },
+    "relay": {
+      "ping_attempts": 100,
+      "ping_successes": 100,
+      "rtt_median_ms": 24.83473,
+      "rtt_p95_ms": 47.97175,
+      "up": {
+        "attempted": 5,
+        "received_summary": 5,
+        "full_20MB": 4,
+        "median_wall_mbps": 48.641385,
+        "median_steady_mbps": 48.999036,
+        "steady_verified": 5
+      },
+      "down": {
+        "attempted": 5,
+        "received_summary": 5,
+        "full_20MB": 5,
+        "median_wall_mbps": 40.937995,
+        "median_steady_mbps": 41.450658,
+        "steady_verified": 5
+      }
+    }
+  },
+  "rounds": [
+    {
+      "mode": "relay",
+      "round": 1,
+      "start": "2026-12-28T12:34:12.683+08:00",
+      "ping_attempts": 20,
+      "ping_rtt_ms": [
+        25.107709,
+        24.597416,
+        42.880625,
+        84.696042,
+        24.713541,
+        23.874084,
+        24.26225,
+        43.728875,
+        24.008083,
+        23.917667,
+        24.200084,
+        46.949209,
+        24.064875,
+        24.707709,
+        24.3965,
+        43.916959,
+        24.485166,
+        25.265041,
+        27.205792,
+        39.584125
+      ],
+      "up": {
+        "bytes": 20000000,
+        "elapsed_ms": 2766.0,
+        "end": "Bytes",
+        "mbps": 57.63489,
+        "steady_bytes": 14999480,
+        "steady_ms": 2082.0,
+        "measured_at": "2026-12-28T12:34:18.185+08:00",
+        "wall_ms": 2819.457375,
+        "wall_mbps": 56.748508
+      },
+      "down": {
+        "bytes": 20000000,
+        "elapsed_ms": 3832.823791,
+        "end": "Bytes",
+        "mbps": 41.450658,
+        "steady_bytes": 14994121,
+        "steady_ms": 2893.873708,
+        "measured_at": "2026-12-28T12:34:22.400+08:00",
+        "wall_ms": 3863.30875,
+        "wall_mbps": 41.415276
+      }
+    },
+    {
+      "mode": "direct",
+      "round": 1,
+      "start": "2026-12-28T12:34:24.752+08:00",
+      "ping_attempts": 20,
+      "ping_rtt_ms": [
+        19.187959,
+        15.906458,
+        15.828791,
+        98.44875,
+        17.11425,
+        15.8285,
+        16.086208,
+        77.873625,
+        17.52425,
+        16.331666,
+        15.824125,
+        67.761625,
+        16.713666,
+        17.826,
+        16.68275,
+        65.570125,
+        16.254916,
+        16.642584,
+        17.6015,
+        65.820833
+      ],
+      "up": {
+        "bytes": 56035,
+        "elapsed_ms": 42.0,
+        "end": "Time",
+        "mbps": 10.673333,
+        "steady_bytes": null,
+        "steady_ms": null,
+        "measured_at": "2026-12-28T12:34:32.453+08:00",
+        "wall_ms": 5034.394792,
+        "wall_mbps": 0.089043
+      }
+    },
+    {
+      "mode": "relay",
+      "round": 2,
+      "start": "2026-12-28T12:34:34.456+08:00",
+      "ping_attempts": 20,
+      "ping_rtt_ms": [
+        24.652083,
+        80.7775,
+        25.539125,
+        23.928416,
+        24.444875,
+        40.705916,
+        23.775208,
+        23.963208,
+        25.464083,
+        44.44725,
+        23.5685,
+        23.704042,
+        24.563708,
+        47.97175,
+        23.997,
+        25.938375,
+        23.884625,
+        52.3715,
+        24.47925,
+        30.224417
+      ],
+      "up": {
+        "bytes": 20000000,
+        "elapsed_ms": 2988.0,
+        "end": "Bytes",
+        "mbps": 59.456083,
+        "steady_bytes": 14997797,
+        "steady_ms": 2018.0,
+        "measured_at": "2026-12-28T12:34:40.167+08:00",
+        "wall_ms": 3037.31975,
+        "wall_mbps": 52.678023
+      },
+      "down": {
+        "bytes": 20000000,
+        "elapsed_ms": 3880.405875,
+        "end": "Bytes",
+        "mbps": 38.951894,
+        "steady_bytes": 14971837,
+        "steady_ms": 3074.938917,
+        "measured_at": "2026-12-28T12:34:44.427+08:00",
+        "wall_ms": 3908.349666,
+        "wall_mbps": 40.937995
+      }
+    },
+    {
+      "mode": "direct",
+      "round": 2,
+      "start": "2026-12-28T12:34:46.780+08:00",
+      "ping_attempts": 5,
+      "ping_rtt_ms": []
+    },
+    {
+      "mode": "relay",
+      "round": 3,
+      "start": "2026-12-28T12:34:59.297+08:00",
+      "ping_attempts": 20,
+      "ping_rtt_ms": [
+        24.920375,
+        23.760292,
+        24.068625,
+        25.01875,
+        28.41775,
+        23.281292,
+        24.366375,
+        25.769083,
+        41.319417,
+        24.516208,
+        24.682083,
+        26.222291,
+        43.059375,
+        23.943667,
+        24.434792,
+        25.380875,
+        40.563583,
+        24.874292,
+        24.38625,
+        23.433375
+      ],
+      "up": {
+        "bytes": 17094915,
+        "elapsed_ms": 5000.0,
+        "end": "Time",
+        "mbps": 23.368969,
+        "steady_bytes": 12081757,
+        "steady_ms": 4136.0,
+        "measured_at": "2026-12-28T12:35:06.958+08:00",
+        "wall_ms": 5079.49225,
+        "wall_mbps": 26.923817
+      },
+      "down": {
+        "bytes": 20000000,
+        "elapsed_ms": 4586.705417,
+        "end": "Bytes",
+        "mbps": 30.975364,
+        "steady_bytes": 14968160,
+        "steady_ms": 3865.823167,
+        "measured_at": "2026-12-28T12:35:11.928+08:00",
+        "wall_ms": 4618.051875,
+        "wall_mbps": 34.646644
+      }
+    },
+    {
+      "mode": "direct",
+      "round": 3,
+      "start": "2026-12-28T12:35:14.282+08:00",
+      "ping_attempts": 5,
+      "ping_rtt_ms": []
+    },
+    {
+      "mode": "relay",
+      "round": 4,
+      "start": "2026-12-28T12:35:26.443+08:00",
+      "ping_attempts": 20,
+      "ping_rtt_ms": [
+        103.259541,
+        24.074375,
+        32.249167,
+        25.44575,
+        52.257875,
+        25.000583,
+        24.236292,
+        23.652666,
+        46.701209,
+        31.4785,
+        25.435708,
+        25.229083,
+        32.43925,
+        24.071292,
+        23.977167,
+        24.795167,
+        46.902208,
+        25.422792,
+        24.580916,
+        25.359875
+      ],
+      "up": {
+        "bytes": 20000000,
+        "elapsed_ms": 3561.0,
+        "end": "Bytes",
+        "mbps": 48.800179,
+        "steady_bytes": 14999955,
+        "steady_ms": 2459.0,
+        "measured_at": "2026-12-28T12:35:32.835+08:00",
+        "wall_ms": 3689.523083,
+        "wall_mbps": 43.366038
+      },
+      "down": {
+        "bytes": 20000000,
+        "elapsed_ms": 4130.796291,
+        "end": "Bytes",
+        "mbps": 43.672949,
+        "steady_bytes": 15716976,
+        "steady_ms": 2879.031791,
+        "measured_at": "2026-12-28T12:35:37.345+08:00",
+        "wall_ms": 4157.985542,
+        "wall_mbps": 38.480172
+      }
+    },
+    {
+      "mode": "direct",
+      "round": 4,
+      "start": "2026-12-28T12:35:39.698+08:00",
+      "ping_attempts": 5,
+      "ping_rtt_ms": []
+    },
+    {
+      "mode": "relay",
+      "round": 5,
+      "start": "2026-12-28T12:35:52.216+08:00",
+      "ping_attempts": 20,
+      "ping_rtt_ms": [
+        38.599708,
+        24.262334,
+        24.70875,
+        24.756833,
+        44.248541,
+        24.155458,
+        28.708542,
+        24.136875,
+        40.272708,
+        23.961542,
+        24.943791,
+        24.227459,
+        42.361417,
+        24.148167,
+        23.95775,
+        23.4755,
+        47.814959,
+        25.187875,
+        24.076208,
+        37.966208
+      ],
+      "up": {
+        "bytes": 20000000,
+        "elapsed_ms": 3232.0,
+        "end": "Bytes",
+        "mbps": 48.999036,
+        "steady_bytes": 14993705,
+        "steady_ms": 2448.0,
+        "measured_at": "2026-12-28T12:35:58.134+08:00",
+        "wall_ms": 3289.380042,
+        "wall_mbps": 48.641385
+      },
+      "down": {
+        "bytes": 20000000,
+        "elapsed_ms": 3414.238708,
+        "end": "Bytes",
+        "mbps": 46.681391,
+        "steady_bytes": 14997444,
+        "steady_ms": 2570.179458,
+        "measured_at": "2026-12-28T12:36:01.964+08:00",
+        "wall_ms": 3478.198208,
+        "wall_mbps": 46.000829
+      }
+    },
+    {
+      "mode": "direct",
+      "round": 5,
+      "start": "2026-12-28T12:36:04.317+08:00",
+      "ping_attempts": 5,
+      "ping_rtt_ms": []
+    }
+  ],
+  "path_checks": [
+    {
+      "time": "2026-12-28T12:34:12.217+08:00",
+      "mode": "direct",
+      "round": 0,
+      "phase": "warm",
+      "via": "direct",
+      "hops": 0,
+      "leg": null,
+      "udp": "WholePath",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:34:12.683+08:00",
+      "mode": "relay",
+      "round": 0,
+      "phase": "warm",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:34:15.366+08:00",
+      "mode": "relay",
+      "round": 1,
+      "phase": "before",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:34:18.185+08:00",
+      "mode": "relay",
+      "round": 1,
+      "phase": "up",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:34:22.400+08:00",
+      "mode": "relay",
+      "round": 1,
+      "phase": "down",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:34:27.419+08:00",
+      "mode": "direct",
+      "round": 1,
+      "phase": "before",
+      "via": "direct",
+      "hops": 0,
+      "leg": null,
+      "udp": "WholePath",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:34:32.453+08:00",
+      "mode": "direct",
+      "round": 1,
+      "phase": "up",
+      "via": "none",
+      "hops": 0,
+      "leg": null,
+      "udp": "None",
+      "verified": false
+    },
+    {
+      "time": "2026-12-28T12:34:37.130+08:00",
+      "mode": "relay",
+      "round": 2,
+      "phase": "before",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:34:40.167+08:00",
+      "mode": "relay",
+      "round": 2,
+      "phase": "up",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:34:44.427+08:00",
+      "mode": "relay",
+      "round": 2,
+      "phase": "down",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:34:57.297+08:00",
+      "mode": "direct",
+      "round": 2,
+      "phase": "before",
+      "via": "none",
+      "hops": 0,
+      "leg": null,
+      "udp": "None",
+      "verified": false
+    },
+    {
+      "time": "2026-12-28T12:35:01.879+08:00",
+      "mode": "relay",
+      "round": 3,
+      "phase": "before",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:35:06.959+08:00",
+      "mode": "relay",
+      "round": 3,
+      "phase": "up",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:35:11.928+08:00",
+      "mode": "relay",
+      "round": 3,
+      "phase": "down",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:35:24.441+08:00",
+      "mode": "direct",
+      "round": 3,
+      "phase": "before",
+      "via": "none",
+      "hops": 0,
+      "leg": null,
+      "udp": "None",
+      "verified": false
+    },
+    {
+      "time": "2026-12-28T12:35:29.145+08:00",
+      "mode": "relay",
+      "round": 4,
+      "phase": "before",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:35:32.835+08:00",
+      "mode": "relay",
+      "round": 4,
+      "phase": "up",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:35:37.345+08:00",
+      "mode": "relay",
+      "round": 4,
+      "phase": "down",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:35:50.215+08:00",
+      "mode": "direct",
+      "round": 4,
+      "phase": "before",
+      "via": "none",
+      "hops": 0,
+      "leg": null,
+      "udp": "None",
+      "verified": false
+    },
+    {
+      "time": "2026-12-28T12:35:54.845+08:00",
+      "mode": "relay",
+      "round": 5,
+      "phase": "before",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:35:58.134+08:00",
+      "mode": "relay",
+      "round": 5,
+      "phase": "up",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:36:01.964+08:00",
+      "mode": "relay",
+      "round": 5,
+      "phase": "down",
+      "via": "relay",
+      "hops": 1,
+      "leg": "udp",
+      "udp": "OwnLeg",
+      "verified": true
+    },
+    {
+      "time": "2026-12-28T12:36:14.836+08:00",
+      "mode": "direct",
+      "round": 5,
+      "phase": "before",
+      "via": "none",
+      "hops": 0,
+      "leg": null,
+      "udp": "None",
+      "verified": false
+    }
+  ],
+  "relay_end": {
+    "at_mapping": [
+      true,
+      true
+    ],
+    "both_udp": true,
+    "drops": 0,
+    "event": "end",
+    "forwarded_bytes": 204747874,
+    "forwarded_packets": 170130,
+    "ignored": 15,
+    "legs": [
+      "Udp",
+      "Udp"
+    ],
+    "no_session": 0,
+    "reason": "stop",
+    "send_buffer_full": 0,
+    "sessions": 2,
+    "sessions_opened": 2,
+    "udp": [
+      true,
+      true
+    ],
+    "unattached": 0,
+    "time": "2026-12-28T12:36:20.856+08:00"
+  },
+  "forwarding": [
+    {
+      "time": "2026-12-28T12:34:11.923+08:00",
+      "both_udp": false,
+      "sessions": 0,
+      "forwarded_packets": 0,
+      "forwarded_bytes": 0,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:12.258+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 0,
+      "forwarded_bytes": 0,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:14.920+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 93,
+      "forwarded_bytes": 19060,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:17.921+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 15682,
+      "forwarded_bytes": 18448677,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:20.918+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 28855,
+      "forwarded_bytes": 34317330,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:23.927+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 34814,
+      "forwarded_bytes": 41557444,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:26.935+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 34814,
+      "forwarded_bytes": 41557444,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:29.932+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 34814,
+      "forwarded_bytes": 41557444,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:32.932+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 34814,
+      "forwarded_bytes": 41557444,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:35.929+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 34867,
+      "forwarded_bytes": 41560418,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:38.919+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 44091,
+      "forwarded_bytes": 52510442,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:41.986+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 58754,
+      "forwarded_bytes": 70176112,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:44.924+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 69590,
+      "forwarded_bytes": 83095266,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:47.921+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 69590,
+      "forwarded_bytes": 83095266,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:50.932+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 69590,
+      "forwarded_bytes": 83095266,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:53.922+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 69590,
+      "forwarded_bytes": 83095266,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:56.925+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 69590,
+      "forwarded_bytes": 83095266,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:34:59.923+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 69614,
+      "forwarded_bytes": 83096630,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:02.954+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 74037,
+      "forwarded_bytes": 88688614,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:05.923+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 81537,
+      "forwarded_bytes": 97955899,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:08.920+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 90661,
+      "forwarded_bytes": 109037912,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:11.928+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 101100,
+      "forwarded_bytes": 121684216,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:15.011+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 101113,
+      "forwarded_bytes": 121692041,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:17.930+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 101113,
+      "forwarded_bytes": 121692041,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:20.919+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 101113,
+      "forwarded_bytes": 121692041,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:23.925+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 101113,
+      "forwarded_bytes": 121692041,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:26.919+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 101132,
+      "forwarded_bytes": 121693073,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:29.919+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 103720,
+      "forwarded_bytes": 124690099,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:32.925+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 118618,
+      "forwarded_bytes": 142464717,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:35.982+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 129476,
+      "forwarded_bytes": 155722189,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:38.922+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 135613,
+      "forwarded_bytes": 163215486,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:41.932+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 135613,
+      "forwarded_bytes": 163215486,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:44.929+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 135613,
+      "forwarded_bytes": 163215486,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:47.928+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 135613,
+      "forwarded_bytes": 163215486,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:50.934+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 135613,
+      "forwarded_bytes": 163215486,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:53.932+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 135684,
+      "forwarded_bytes": 163219383,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:56.952+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 146123,
+      "forwarded_bytes": 175646563,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:35:59.920+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 159774,
+      "forwarded_bytes": 192145093,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:36:02.932+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 170128,
+      "forwarded_bytes": 204747758,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:36:05.932+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 170128,
+      "forwarded_bytes": 204747758,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:36:09.009+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 170128,
+      "forwarded_bytes": 204747758,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:36:11.933+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 170128,
+      "forwarded_bytes": 204747758,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:36:14.922+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 170128,
+      "forwarded_bytes": 204747758,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:36:17.935+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 170130,
+      "forwarded_bytes": 204747874,
+      "drops": 0
+    },
+    {
+      "time": "2026-12-28T12:36:20.856+08:00",
+      "both_udp": true,
+      "sessions": 2,
+      "forwarded_packets": 170130,
+      "forwarded_bytes": 204747874,
+      "drops": 0
+    }
+  ],
+  "direct_retest": {
+    "start": "2026-12-28T12:37:59.509+08:00",
+    "end": "2026-12-28T12:38:47.909+08:00",
+    "method": "Fresh connection. Requested downloads in rounds 1-5, upload only at the end of round 5. No relay forwards.",
+    "summary": {
+      "ping_attempts": 100,
+      "ping_successes": 100,
+      "rtt_median_ms": 16.745041,
+      "rtt_p95_ms": 68.426667,
+      "up": {
+        "attempted": 1,
+        "received_summary": 1,
+        "full_20MB": 1,
+        "median_wall_mbps": 58.811212,
+        "median_steady_mbps": 58.500763,
+        "steady_verified": 1
+      },
+      "down": {
+        "attempted": 5,
+        "received_summary": 5,
+        "full_20MB": 5,
+        "median_wall_mbps": 38.047508,
+        "median_steady_mbps": 37.265886,
+        "steady_verified": 5
+      }
+    },
+    "rounds": [
+      {
+        "mode": "direct",
+        "round": 1,
+        "start": "2026-12-28T12:37:59.509+08:00",
+        "ping_attempts": 20,
+        "ping_rtt_ms": [
+          17.516916,
+          16.417291,
+          15.847083,
+          15.840834,
+          15.742291,
+          68.229458,
+          17.274167,
+          16.742125,
+          16.929584,
+          65.288584,
+          17.144833,
+          16.059833,
+          15.8545,
+          67.676334,
+          16.138583,
+          17.26975,
+          16.059375,
+          65.799791,
+          17.97725,
+          15.998458
+        ],
+        "down": {
+          "bytes": 20000000,
+          "elapsed_ms": 4184.314875,
+          "end": "Bytes",
+          "mbps": 41.322858,
+          "steady_bytes": 15151021,
+          "steady_ms": 2933.199042,
+          "measured_at": "2026-12-28T12:38:06.283+08:00",
+          "wall_ms": 4205.268833,
+          "wall_mbps": 38.047508
+        }
+      },
+      {
+        "mode": "direct",
+        "round": 2,
+        "start": "2026-12-28T12:38:08.636+08:00",
+        "ping_attempts": 20,
+        "ping_rtt_ms": [
+          17.50475,
+          15.934625,
+          16.129917,
+          87.498959,
+          16.492958,
+          17.301166,
+          16.747958,
+          67.001791,
+          16.093792,
+          15.801333,
+          17.428916,
+          67.651,
+          16.145583,
+          17.115583,
+          15.565541,
+          67.204208,
+          16.377292,
+          17.142334,
+          16.192542,
+          70.238334
+        ],
+        "down": {
+          "bytes": 20000000,
+          "elapsed_ms": 4323.716458,
+          "end": "Bytes",
+          "mbps": 36.446042,
+          "steady_bytes": 14997010,
+          "steady_ms": 3291.882292,
+          "measured_at": "2026-12-28T12:38:15.623+08:00",
+          "wall_ms": 4344.250333,
+          "wall_mbps": 36.83029
+        }
+      },
+      {
+        "mode": "direct",
+        "round": 3,
+        "start": "2026-12-28T12:38:17.976+08:00",
+        "ping_attempts": 20,
+        "ping_rtt_ms": [
+          17.695417,
+          16.762167,
+          15.965541,
+          16.378333,
+          66.721042,
+          15.851667,
+          18.3745,
+          15.542125,
+          65.049333,
+          16.708875,
+          16.513291,
+          16.506209,
+          68.426667,
+          18.437167,
+          16.491125,
+          16.172458,
+          64.508125,
+          16.520875,
+          17.180042,
+          16.154167
+        ],
+        "down": {
+          "bytes": 20000000,
+          "elapsed_ms": 4473.860916,
+          "end": "Bytes",
+          "mbps": 35.85219,
+          "steady_bytes": 14994439,
+          "steady_ms": 3345.834958,
+          "measured_at": "2026-12-28T12:38:25.090+08:00",
+          "wall_ms": 4545.395458,
+          "wall_mbps": 35.200458
+        }
+      },
+      {
+        "mode": "direct",
+        "round": 4,
+        "start": "2026-12-28T12:38:27.445+08:00",
+        "ping_attempts": 20,
+        "ping_rtt_ms": [
+          18.371708,
+          16.892334,
+          16.298333,
+          16.424834,
+          35.385083,
+          21.149667,
+          16.663708,
+          16.044667,
+          64.99225,
+          16.399625,
+          17.488041,
+          16.323417,
+          65.875541,
+          16.418917,
+          16.539,
+          16.398291,
+          69.097792,
+          17.540292,
+          16.424833,
+          16.359083
+        ],
+        "down": {
+          "bytes": 20000000,
+          "elapsed_ms": 3423.03225,
+          "end": "Bytes",
+          "mbps": 45.551733,
+          "steady_bytes": 14940856,
+          "steady_ms": 2623.98025,
+          "measured_at": "2026-12-28T12:38:33.477+08:00",
+          "wall_ms": 3494.185166,
+          "wall_mbps": 45.790361
+        }
+      },
+      {
+        "mode": "direct",
+        "round": 5,
+        "start": "2026-12-28T12:38:35.829+08:00",
+        "ping_attempts": 20,
+        "ping_rtt_ms": [
+          22.19975,
+          16.6055,
+          17.233041,
+          17.17375,
+          32.665709,
+          16.566917,
+          16.350625,
+          16.171667,
+          69.116791,
+          16.539,
+          18.425917,
+          16.01275,
+          66.272375,
+          16.631167,
+          16.597,
+          16.205833,
+          69.371667,
+          17.194375,
+          17.427416,
+          16.825083
+        ],
+        "down": {
+          "bytes": 20000000,
+          "elapsed_ms": 4041.985958,
+          "end": "Bytes",
+          "mbps": 37.265886,
+          "steady_bytes": 14998455,
+          "steady_ms": 3219.771541,
+          "measured_at": "2026-12-28T12:38:42.483+08:00",
+          "wall_ms": 4110.245167,
+          "wall_mbps": 38.927118
+        },
+        "up": {
+          "bytes": 20000000,
+          "elapsed_ms": 2685.0,
+          "end": "Bytes",
+          "mbps": 58.500763,
+          "steady_bytes": 14998133,
+          "steady_ms": 2051.0,
+          "measured_at": "2026-12-28T12:38:45.556+08:00",
+          "wall_ms": 2720.569666,
+          "wall_mbps": 58.811212
+        }
+      }
+    ],
+    "path_checks": [
+      {
+        "time": "2026-12-28T12:37:59.509+08:00",
+        "mode": "direct",
+        "round": 0,
+        "phase": "warm",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:02.078+08:00",
+        "mode": "direct",
+        "round": 1,
+        "phase": "before",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:06.283+08:00",
+        "mode": "direct",
+        "round": 1,
+        "phase": "down",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:11.279+08:00",
+        "mode": "direct",
+        "round": 2,
+        "phase": "before",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:15.624+08:00",
+        "mode": "direct",
+        "round": 2,
+        "phase": "down",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:20.545+08:00",
+        "mode": "direct",
+        "round": 3,
+        "phase": "before",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:25.091+08:00",
+        "mode": "direct",
+        "round": 3,
+        "phase": "down",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:29.983+08:00",
+        "mode": "direct",
+        "round": 4,
+        "phase": "before",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:33.477+08:00",
+        "mode": "direct",
+        "round": 4,
+        "phase": "down",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:38.373+08:00",
+        "mode": "direct",
+        "round": 5,
+        "phase": "before",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:42.483+08:00",
+        "mode": "direct",
+        "round": 5,
+        "phase": "down",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      },
+      {
+        "time": "2026-12-28T12:38:45.556+08:00",
+        "mode": "direct",
+        "round": 5,
+        "phase": "up",
+        "via": "direct",
+        "hops": 0,
+        "leg": null,
+        "udp": "WholePath",
+        "verified": true
+      }
+    ],
+    "nas_log": [
+      {
+        "mode": "direct",
+        "round": 1,
+        "nas_role": "Source",
+        "bytes": 20000000,
+        "verified_after": true
+      },
+      {
+        "mode": "direct",
+        "round": 2,
+        "nas_role": "Source",
+        "bytes": 20000000,
+        "verified_after": true
+      },
+      {
+        "mode": "direct",
+        "round": 3,
+        "nas_role": "Source",
+        "bytes": 20000000,
+        "verified_after": true
+      },
+      {
+        "mode": "direct",
+        "round": 4,
+        "nas_role": "Source",
+        "bytes": 20000000,
+        "verified_after": true
+      },
+      {
+        "mode": "direct",
+        "round": 5,
+        "nas_role": "Source",
+        "bytes": 20000000,
+        "verified_after": true
+      },
+      {
+        "mode": "direct",
+        "round": 5,
+        "nas_role": "Sink",
+        "bytes": 20000000,
+        "verified_after": true
+      }
+    ]
+  },
+  "nas_log": [
+    {
+      "mode": "relay",
+      "round": 1,
+      "nas_role": "Sink",
+      "bytes": 20000000,
+      "verified_after": true
+    },
+    {
+      "mode": "relay",
+      "round": 1,
+      "nas_role": "Source",
+      "bytes": 20000000,
+      "verified_after": true
+    },
+    {
+      "mode": "direct",
+      "round": 1,
+      "nas_role": "Sink",
+      "bytes": 56035,
+      "verified_after": true
+    },
+    {
+      "mode": "relay",
+      "round": 2,
+      "nas_role": "Sink",
+      "bytes": 20000000,
+      "verified_after": true
+    },
+    {
+      "mode": "relay",
+      "round": 2,
+      "nas_role": "Source",
+      "bytes": 20000000,
+      "verified_after": true
+    },
+    {
+      "mode": "relay",
+      "round": 3,
+      "nas_role": "Sink",
+      "bytes": 17094915,
+      "verified_after": true
+    },
+    {
+      "mode": "relay",
+      "round": 3,
+      "nas_role": "Source",
+      "bytes": 20000000,
+      "verified_after": true
+    },
+    {
+      "mode": "relay",
+      "round": 4,
+      "nas_role": "Sink",
+      "bytes": 20000000,
+      "verified_after": true
+    },
+    {
+      "mode": "relay",
+      "round": 4,
+      "nas_role": "Source",
+      "bytes": 20000000,
+      "verified_after": true
+    },
+    {
+      "mode": "relay",
+      "round": 5,
+      "nas_role": "Sink",
+      "bytes": 20000000,
+      "verified_after": true
+    },
+    {
+      "mode": "relay",
+      "round": 5,
+      "nas_role": "Source",
+      "bytes": 20000000,
+      "verified_after": true
+    }
+  ]
+}
