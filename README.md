@@ -3,22 +3,25 @@
 [ice3tier](https://github.com/fuqiuluo/ice3tier) 的官网包含首页、测试报告和下载页。产品文档由独立站点维护。
 
 ```sh
-npm install
+npm ci
 npm run dev      # http://localhost:3000
 npm run build
 ```
 
 ## 发布到 Cloudflare Pages
 
-正式地址为 [ice3tier.icu](https://ice3tier.icu)，对应 Pages 项目 `ice3tier` 的生产分支 `main`。项目采用直接上传，推送代码不会触发部署。
+Cloudflare Pages 项目 `ice3tier` 通过 GitHub App 连接到 [StarryKira/ice3tier-site](https://github.com/StarryKira/ice3tier-site)。推送到 `main` 或将 PR 合并到 `main` 后，Pages 会自动构建并发布到 [ice3tier.icu](https://ice3tier.icu)。其他分支不触发部署。
+
+Pages 在仓库根目录使用 `.node-version` 指定的 Node.js 24，执行 `npm run lint && npm run build:pages`，发布目录为 `out`。构建失败时，线上保留上一次成功发布的版本。
+
+在本地检查发布产物时，先运行 `npm ci`，然后执行以下命令。
 
 ```sh
 npm run lint
 npm run build:pages
-npx wrangler pages deploy out --project-name ice3tier --branch main
 ```
 
-发布前确认 Wrangler 已登录托管该域名的账户。`build:pages` 将分享图片的域名设为 `https://ice3tier.icu`，静态页面、字体许可和 Pages 函数都放在 `out/` 中。只有 `/api/release` 会调用函数，其他请求由 Pages 直接提供静态文件。
+`build:pages` 将分享图片的域名设为 `https://ice3tier.icu`，静态页面、字体许可和 Pages 函数都放在 `out/` 中。只有 `/api/release` 会调用函数，其他请求由 Pages 直接提供静态文件。
 
 首页和下载页在构建时读取 GitHub 最新版本。浏览器加载页面后从 `/api/release` 更新版本号，边缘缓存一小时。接口不可用时保留构建时的版本，下载链接始终指向 GitHub 的最新发布。
 
